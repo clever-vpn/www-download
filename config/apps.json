@@ -14,7 +14,7 @@
     },
     {
       "repo": "clever-vpn/clever-vpn-client-android",
-      "source_release_tag": "v2.1.6",
+      "source_release_tag": "v2.1.7",
       "target_dir": "android",
       "asset_suffixes": [".apk"]
     }
